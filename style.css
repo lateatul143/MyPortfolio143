@@ -1,0 +1,130 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  position: relative
+}
+body {
+  background: #ededed;
+}
+a {
+  color: #fff;
+  text-decoration: none;
+}
+.navbar {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 100%;
+  padding: 25px 9%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 100;
+  
+}
+.navbar .logo {
+  font-size: 30px;
+  font-weight: 700;
+  color: aqua;
+}
+.navbar ul {
+  display: flex;
+}
+.navbar ul li {
+  list-style: none;
+  margin-left: 35px;
+}
+.navbar ul li a {
+  font-size: 20px;
+  font-weight: 500;
+  transition: 0.5s;
+}
+.navbar ul li:hover a {
+  color: #7cf03d;
+}
+.login-btn{
+  border: 2px solid red;
+  /* background-color: white; */
+  color: black;
+  padding: 8px 15px;
+  border-radius: 30%;
+  font-weight: 300;
+  background-color: whitesmoke;
+}
+
+.home {
+  position: relative;
+  width: 100%;
+  justify-content: space-between;
+  height: 100vh;
+  background: #0F4F51;
+  display: flex;
+  align-items: center;
+  padding: 70px 10% 0;
+}
+
+.home-info {
+  max-width: 600px;
+}
+.home-info h3 {
+  font-size: 32px;
+  font-weight: 700;
+}
+.home-info h1 {
+  font-size: 56px;
+  font-weight: 700;
+  margin: -3px 0;
+}
+.home-info p {
+  font-size: 20px;
+}
+.home-sec a {
+  display: inline-block;
+  justify-content: center;
+  align-items: center;
+  padding: 2px;
+ background: transparent;
+  border-radius: 50%;
+  font-size: 8px;
+  color: #0ef;
+  margin: 15px 5px 30px 0;
+    transition: 3s;
+
+}
+.home-sec a:hover{
+  background: #00aeed;
+  color: #00dae1;
+  box-shadow: 0 0 25px #85B7B9, 0 0 50px #85B7B9, 0 0 100px #85B7B9;
+}
+.btn{
+  display: inline-flex;
+  padding: 12px 28px;
+  background: rgb(38, 186, 197);
+  border-radius: 40px;
+  font-size: 16px;
+  color: #081b29;
+  letter-spacing: 1px;
+  cursor: pointer;
+  font-weight: 600;
+    transition: 5s;
+
+}
+.btn:hover{
+  box-shadow: 0 0 5px cyan,
+  0 0 25px cyan, 0 0 50px cyan
+  
+}
+
+.home-img,.img-box{
+ height: 400px;
+ width: 400px;
+  border: 2px solid chocolate;
+  border-radius: 50%;
+  box-shadow: 0 0 20px rgba(0, 188, 212, 0.6);
+  display: flex;
+  left: -60px;
+  top: 30px;
+  /* right: 10px;/ */
+  
+}
